@@ -1,0 +1,4 @@
+﻿  main.c
+C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\ExecutableProject\main.c(24,14): warning C4113: "FARPROC" отличается в списках параметров от "FunGetWidth"
+C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\ExecutableProject\main.c(24,14): warning C4133: инициализация: несовместимые типы - из "FARPROC" в "FunGetWidth"
+  ExecutableProject.vcxproj -> C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\x64\Debug\ExecutableProject.exe

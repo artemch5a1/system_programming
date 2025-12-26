@@ -1,0 +1,3 @@
+﻿  main.c
+C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\Secundomer\main.c(102,29): warning C4113: "DWORD (__cdecl *)()" отличается в списках параметров от "LPTHREAD_START_ROUTINE"
+  Secundomer.vcxproj -> C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\x64\Debug\Secundomer.exe

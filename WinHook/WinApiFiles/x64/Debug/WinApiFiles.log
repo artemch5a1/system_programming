@@ -1,0 +1,6 @@
+﻿  main.c
+C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\WinApiFiles\main.c(5,12): warning C4026: функция объявлена со списком формальных параметров
+C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\WinApiFiles\main.c(21,17): warning C4090: "функция": разные квалификаторы "const"
+C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\WinApiFiles\main.c(27,16): warning C4047: функция: "LPCWSTR" отличается по уровням косвенного обращения от "LPCSTR [100]"
+C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\WinApiFiles\main.c(27,16): warning C4024: MessageBoxW: различные типы для формального и фактического параметров 2
+  WinApiFiles.vcxproj -> C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\x64\Debug\WinApiFiles.exe

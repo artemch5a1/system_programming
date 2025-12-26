@@ -1,0 +1,3 @@
+﻿  main.c
+C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\ClipboardClient\main.c(12,17): warning C4133: функция: несовместимые типы - из "char *" в "LPCWSTR"
+  ClipboardClient.vcxproj -> C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\x64\Debug\ClipboardClient.exe

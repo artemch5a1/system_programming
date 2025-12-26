@@ -1,0 +1,4 @@
+﻿  main.c
+C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\serverRepeat\main.c(44,5): warning C4013: gets: нет определения; предполагается "extern" с возвратом типа "int"
+C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\serverRepeat\main.c(46,12): warning C4047: =: "char *" отличается по уровням косвенного обращения от "char (*)[200]"
+  serverRepeat.vcxproj -> C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\x64\Debug\serverRepeat.exe

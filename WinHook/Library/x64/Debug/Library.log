@@ -1,0 +1,3 @@
+﻿  main.c
+C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\Library\main.c(18,17): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+  Library.vcxproj -> C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\x64\Debug\Library.dll

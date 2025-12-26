@@ -1,0 +1,4 @@
+﻿  main.c
+C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\ClipboardBuff\main.c(27,17): warning C4133: функция: несовместимые типы - из "LPWSTR" в "LPCSTR"
+C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\ClipboardBuff\main.c(32,19): warning C4133: функция: несовместимые типы - из "char [13]" в "LPWSTR"
+  ClipboardBuff.vcxproj -> C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\x64\Debug\ClipboardBuff.exe

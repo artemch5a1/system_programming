@@ -1,0 +1,3 @@
+﻿  main.c
+C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\CmdArgs\main.c(5,2): warning C4013: system: нет определения; предполагается "extern" с возвратом типа "int"
+  CmdArgs.vcxproj -> C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\x64\Debug\CmdArgs.exe

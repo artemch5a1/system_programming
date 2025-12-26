@@ -1,0 +1,7 @@
+﻿  main.c
+C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\Collection\main.c(15,8): warning C4244: функция: преобразование "time_t" в "unsigned int", возможна потеря данных
+C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\Collection\main.c(33,21): warning C4133: =: несовместимые типы - из "ListElement *" в "ListElement *"
+C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\Collection\main.c(52,11): warning C4133: =: несовместимые типы - из "ListElement *" в "ListElement *"
+C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\Collection\main.c(69,11): warning C4133: =: несовместимые типы - из "ListElement *" в "ListElement *"
+C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\Collection\main.c(86,11): warning C4133: =: несовместимые типы - из "ListElement *" в "ListElement *"
+  Collection.vcxproj -> C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\x64\Debug\Collection.exe

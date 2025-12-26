@@ -1,0 +1,5 @@
+﻿  main.c
+C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\FunProc\main.c(18,12): warning C4026: функция объявлена со списком формальных параметров
+C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\FunProc\main.c(24,34): warning C4113: "DWORD (__cdecl *)()" отличается в списках параметров от "LPTHREAD_START_ROUTINE"
+C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\FunProc\main.c(15,1): warning C4716: FunProc: должна возвращать значение
+  FunProc.vcxproj -> C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\x64\Debug\FunProc.exe

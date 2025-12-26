@@ -1,0 +1,3 @@
+﻿  main.c
+C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\Treads\main.c(17,1): warning C4716: InvokeThreadIncrement: должна возвращать значение
+  Treads.vcxproj -> C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\x64\Debug\Treads.exe

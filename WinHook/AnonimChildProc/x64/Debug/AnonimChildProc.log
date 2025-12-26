@@ -1,0 +1,5 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(524,5): warning MSB8004: каталог Output заканчивается не косой чертой.  Этот экземпляр сборки добавит косую черту, поскольку она необходима для правильного определения каталога Output.
+  main.c
+C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\AnonimChildProc\main.c(11,10): warning C4312: приведение типов: преобразование из "int" в "HANDLE" большего размера
+C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\AnonimChildProc\main.c(13,11): warning C4312: приведение типов: преобразование из "int" в "HANDLE" большего размера
+  AnonimChildProc.vcxproj -> C:\Users\Lenovo\Documents\Projects\SystemProg\WinHook\AnonimHostProc\AnonimChildProc.exe
